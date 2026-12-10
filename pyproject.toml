@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "weather-cli"
+version = "0.1.0"
+description = "Fetch current weather and a short forecast for any place from the command line."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+weather = "weather_cli.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
